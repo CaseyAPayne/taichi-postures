@@ -8,10 +8,10 @@
 body {
     background-color: #121212;
     color: #f0f0f0;
-    height: 100vh;
+    height: 100dvh; /* Change vh to dvh */
     display: flex;
     justify-content: center;
-    overflow: hidden; /* Prevent the whole body from scrolling */
+    overflow: hidden; 
 }
 
 .app-container {
